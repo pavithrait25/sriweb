@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Category showcase: Birthday, Wedding, Cupcakes & Pastries",
                 "Notice banners for lead times and delivery zones"
             ],
-            liveUrl: "../../cake/index.html",
+            liveUrl: "../index.html",
             whatsappText: "Hi Pavithra, I want a cake shop website like Sri Homemade Cakes"
         },
         portfolio: {
