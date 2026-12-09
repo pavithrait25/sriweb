@@ -132,7 +132,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Full mobile-friendly touch carousel and responsive grid",
                 "Sub-1.2s PageSpeed score on 4G mobile connections"
             ],
-            liveUrl: "../index.html",
+            liveUrl: "https://pavithrait25.github.io/sriboutique/",
             whatsappText: "Hi Pavithra, I want a website like Sri Boutique for my store"
         },
         cake: {
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Category showcase: Birthday, Wedding, Cupcakes & Pastries",
                 "Notice banners for lead times and delivery zones"
             ],
-            liveUrl: "../index.html",
+            liveUrl: "https://pavithrait25.github.io/srihomemadecake/",
             whatsappText: "Hi Pavithra, I want a cake shop website like Sri Homemade Cakes"
         },
         portfolio: {
@@ -160,7 +160,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 "Downloadable resume integration with tracking",
                 "Direct client consultation booking form"
             ],
-            liveUrl: "#contact",
+            liveUrl: "https://pavithrait25.github.io/portfolio/",
             whatsappText: "Hi Pavithra, I want a personal portfolio website"
         },
         realestate: {
